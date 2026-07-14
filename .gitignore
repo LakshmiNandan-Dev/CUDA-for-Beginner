@@ -1,0 +1,15 @@
+# Downloaded datasets & checkpoints produced by the capstone scripts
+data/
+tinyshakespeare.txt
+*.pt
+
+# Compiled binaries from nvcc/g++ examples
+*.o
+*.out
+crash
+hunt
+
+# OS / editor noise
+.DS_Store
+.vscode/
+__pycache__/
